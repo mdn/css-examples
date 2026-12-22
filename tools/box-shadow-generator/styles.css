@@ -955,3 +955,17 @@ body {
   width: 65%;
   float: left;
 }
+
+@media (max-width: 720px) {
+  #controls .wrap-left,
+  #controls .wrap-right {
+    float: none;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  #controls .wrap-left > *,
+  #controls .wrap-right > * {
+    float: none;
+  }
+}
