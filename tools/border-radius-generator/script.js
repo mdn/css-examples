@@ -379,6 +379,7 @@ var BorderRadius = (function BorderRadius() {
     this.height = 50;
     this.size = 0;
     this.rounded = false;
+    this.roundedSizeInitialized = false;
 
     this.unitX = 0;
     this.unitY = 0;
@@ -483,6 +484,10 @@ var BorderRadius = (function BorderRadius() {
           sliderH.style.display = "none";
           sliderR.style.display = "block";
           this.setUnitR(this.unitR);
+          if (!this.roundedSizeInitialized) {
+            this.size = this.width;
+            this.roundedSizeInitialized = true;
+          }
           this.updateRadius();
         }
 
